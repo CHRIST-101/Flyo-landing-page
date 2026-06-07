@@ -1,0 +1,345 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+
+body{
+    font-size: 18px;
+}
+
+main{
+    width: 100%;
+    margin-bottom: 7%;
+    
+}
+
+
+.up-div{
+    display: none;
+}
+
+.low-div{
+
+    position: absolute;
+    top: 0;
+    width: 100%;
+    margin: 0;
+    color: #fff;
+}
+
+.low-div img{
+    width: 100%;
+}
+
+
+.section-div{
+    width: 50%;
+   /*  border: 1px yellow solid ; */
+    margin: auto;
+    margin-top: 8.9%;
+    text-align: center;
+   
+    
+}
+
+.download-div{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.ios-div{
+    background-color: hsl(171, 66%, 44%);
+    color: #fff;
+    padding: 12px;
+    border-radius: 20px;
+    text-align: center;
+    width: 35%;
+}
+
+.mac-div{
+    background-color:  hsl(233, 100%, 69%);
+    color: #fff;
+    padding: 12px;
+    border-radius: 20px;
+    text-align: center;
+    width: 35%;
+}
+
+.nav-div{
+    width: 100%;
+   /*  border: 1px solid blue; */
+    margin: auto;
+    text-align: center;
+    margin-top: 7%;
+}
+
+.section2-div{
+    width: 90%;
+    /* border: 1px purple solid ; */
+    margin-top: 5%;
+    display: flex;
+    gap: 70px;
+}
+
+.computer-class{
+    margin-left: -40px;
+    margin-top: -34px;
+    width: 55%;
+}
+.computer-class img{
+    width: 100%
+}
+
+.search-div{
+    padding: 10px;
+    line-height: 1.5;
+    width: 50%;
+   
+    
+}
+
+.nav2-div{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-top: 7%;
+}
+
+.tab-div{
+    margin-top: 7%;
+    position: relative;
+    left: 25%;
+    width: 50%;
+}
+.tab-div img{
+    width: 100%;
+}
+
+.super-div{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+.create-div{
+    width: 85%;
+    /* border: 1px solid purple; */
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    text-align: center;
+    white-space: nowrap;
+    margin-top: 3%;
+}
+
+.blacklist-dv,h3,p{
+    margin-top: 1%;
+}
+
+.blacklist-div,h3,p{
+    margin-top: 1%;
+}
+
+.section3-div{
+    width: 85%;
+    height: 5%;
+    margin: auto;
+    /* border: 1px solid olive; */
+    display: flex;
+    justify-content: space-evenly;
+    gap: 8px;
+    margin-top: 7%;
+}
+
+.logo-div{
+    color: #fff;
+    /* border: 1px red solid ; */
+    height: 100%;
+    width: 16%;
+}
+
+.clipboard-div{
+    width: 50%;
+    margin: auto;
+    text-align: center;
+    margin-top: 7%;
+}
+
+footer{
+    background-color:   hsl(201, 11%, 66%);
+    height: 140px;
+    display: flex;
+    justify-content: center;
+}
+.polo-div{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.polo-div img{
+    width: 20%
+}
+.foot-div{
+    width: 40%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    column-gap: 20px;
+    padding: 25px;
+}
+.fa-div{
+   width: 30%;
+   display: flex;
+   justify-content: flex-start;
+   align-items: center;
+}
+.media-div{
+    width: 25%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+.media-icon{
+    width: 35px;
+}
+
+a:hover{
+    color: #fff;
+}
+
+
+
+@media screen and (max-width : 1024px) {
+    
+    
+    .section-div{
+        width: 100%;
+    }
+    .nav2-div{
+        width: 100%;
+    }
+    .create-div{
+        width: 100%;
+        font-size: 16px;
+        display: flex;
+        justify-content: space-around;
+        gap: 10px;
+        white-space: wrap;
+        padding: 20px;
+    }
+    .blacklist-div{
+        width: 33%;
+    }
+    .clipboard-div{
+        width: 100%;
+    }
+    .foot-div{
+        width: 64%;
+        column-gap: 10px;
+    }
+    .fa-div{
+        width: 28.5%;
+    }
+    
+    
+}
+
+@media screen and (max-width: 425px) {
+    .section-div{
+        width: 100%;
+        padding: 15px;
+    }
+    .download-div{
+        display: block; 
+    }
+    .ios-div{
+        width: 89%;
+        margin: 20px auto 20px auto;
+    }
+    .mac-div{
+        width: 89%;
+        margin: auto;
+    }
+    .nav-div{
+        padding: 20px;
+    }
+    .section2-div{
+        width: 100%;
+        display: block;
+        margin: 30px auto 10px auto;
+    }
+    .computer-class{
+        width: 96%;
+        margin: 20px auto 10px auto;
+    }
+    .computer-class img{
+        width: 100%;
+    }
+    .search-div{
+        margin: 15px auto auto auto;
+        text-align: center;
+        width: 100%;
+    }
+    .nav2-div{
+        padding: 25px;
+    }
+    .tab-div{
+        width: 90%;
+        margin: 20px  auto 10px -70px;
+    }
+    .super-div{
+        width: 90%;
+        padding: 10px;
+    }
+    .create-div{
+        display: block;
+    }
+    .blacklist-div{
+        margin:  auto auto 20px auto ;
+        width: 90%;
+    }
+    .section3-div{
+        display: block;
+        text-align: center;
+    }
+    .logo-div{
+        margin: auto auto 80px auto ;
+        width: 50%;
+    }
+    .clipboard-div{
+        padding: 15px;
+    }
+    footer{
+        display: block;
+        height: auto;
+    }
+    .polo-div{
+        width: 70%;
+    }
+    .polo-div img{
+        width: 50%;
+        margin-top: 20px;
+        margin-left: 80px;
+    }
+    .foot-div{
+        display: block;
+        width: 100%;
+    }
+    .fa-div{
+        width: 50%;
+        text-align: center;
+        margin-bottom: 30px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .media-div{
+        width: 100%;
+    }
+    .media-icon{
+        margin-bottom: 30px;
+    }
+}
